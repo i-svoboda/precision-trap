@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "precision-trap"
+version = "1.0.0"
+description = "Unfolded fp32 adapter banks and low-precision rounding analysis for continual LLM adaptation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "Igor Svoboda"},
+]
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+hf = [
+    "transformers>=4.48",
+    "datasets>=3.0",
+    "huggingface-hub>=0.26",
+    "accelerate>=1.0",
+    "pyyaml>=6.0",
+]
+gpu = [
+    "transformers>=4.48",
+    "datasets>=3.0",
+    "huggingface-hub>=0.26",
+    "accelerate>=1.0",
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/i-svoboda/precision-trap"
+
+[tool.setuptools.packages.find]
+include = ["precision_trap*"]

@@ -1,0 +1,322 @@
+{
+  "cl4_audit": {
+    "max_seq_len": 224,
+    "n_train": 160,
+    "n_val": 150,
+    "post_select_13gram_overlaps_vs_mmlu_wt2": 0,
+    "tasks": {
+      "ag_news": {
+        "choice_ids": [
+          4337,
+          13180,
+          8025,
+          9965
+        ],
+        "choice_texts": [
+          " World",
+          " Sports",
+          " Business",
+          " Science"
+        ],
+        "rejected_13g": 0,
+        "sample": "Article: The Eyes Are the Window to Hypertension The tiniest blood vessels of the eye can provide a glimpse that may warn of future high blood pressure, Australian researchers report. That finding com"
+      },
+      "arc_challenge": {
+        "choice_ids": [
+          362,
+          425,
+          356,
+          422
+        ],
+        "choice_texts": [
+          " A",
+          " B",
+          " C",
+          " D"
+        ],
+        "rejected_13g": 0,
+        "sample": "Science Question: Which characteristic can a human offspring inherit?\nA. facial scar\nB. blue eyes\nC. long hair\nD. broken leg\nAnswer:"
+      },
+      "boolq": {
+        "choice_ids": [
+          7414,
+          2308
+        ],
+        "choice_texts": [
+          " Yes",
+          " No"
+        ],
+        "rejected_13g": 0,
+        "sample": "Passage: The cougar (Puma concolor), also commonly known as the mountain lion, puma, panther, or catamount, is a large felid of the subfamily Felinae native to the Americas. Its range, from the Canadi"
+      },
+      "sst2": {
+        "choice_ids": [
+          50857,
+          43903
+        ],
+        "choice_texts": [
+          " Negative",
+          " Positive"
+        ],
+        "rejected_13g": 0,
+        "sample": "Review: to the dustbin of history\nClassify the sentiment as Positive or Negative.\nSentiment:"
+      }
+    }
+  },
+  "code_sha256": "833d3303932b872bd04e28f9782a51f392a54b41529c80b90f4e19d3366d993a",
+  "fp8_cl4_svd_ef": {
+    "base_fp8_cl4": {
+      "ag_news": {
+        "acc": 0.74,
+        "choice_nll": 2.95579,
+        "n_correct": 111,
+        "n_total": 150
+      },
+      "arc_challenge": {
+        "acc": 0.88667,
+        "choice_nll": 0.38465,
+        "n_correct": 133,
+        "n_total": 150
+      },
+      "boolq": {
+        "acc": 0.88,
+        "choice_nll": 1.0881,
+        "n_correct": 132,
+        "n_total": 150
+      },
+      "sst2": {
+        "acc": 0.92667,
+        "choice_nll": 0.61497,
+        "n_correct": 139,
+        "n_total": 150
+      }
+    },
+    "base_fp8_mmlu_acc": 0.701,
+    "base_fp8_wt2_ppl": 9.337364,
+    "mmlu_vocab_shift_diag": {},
+    "multiseed_summary_ddof1": {
+      "fp8_persistent_master_ef": {
+        "bwt_mean": -0.00889,
+        "final_avg_acc_mean": 0.87666,
+        "final_avg_acc_std_ddof1": NaN,
+        "mmlu_acc_mean": 0.705,
+        "mmlu_kl_vocab_mean": 0.49897,
+        "wt2_delta_ppl_mean": -0.086658
+      },
+      "fp8_unfolded_fp32_fixed_r16_svd": {
+        "bwt_mean": 0.0,
+        "final_avg_acc_mean": 0.88667,
+        "final_avg_acc_std_ddof1": NaN,
+        "mmlu_acc_mean": 0.705,
+        "mmlu_kl_vocab_mean": 0.70366,
+        "wt2_delta_ppl_mean": -0.116742
+      }
+    },
+    "real_adamw_benford_cauchy": {},
+    "runs": {
+      "44": {
+        "fp8_persistent_master_ef": {
+          "acc_matrix_4x4": [
+            [
+              0.90667,
+              0.88,
+              0.92,
+              0.74
+            ],
+            [
+              0.90667,
+              0.84667,
+              0.93333,
+              0.74
+            ],
+            [
+              0.90667,
+              0.86667,
+              0.96,
+              0.74667
+            ],
+            [
+              0.89333,
+              0.84,
+              0.95333,
+              0.82
+            ]
+          ],
+          "backward_transfer_bwt": -0.00889,
+          "choice_nll_matrix_4x4": [
+            [
+              0.32873,
+              1.03961,
+              0.58052,
+              2.70885
+            ],
+            [
+              0.35398,
+              0.31142,
+              0.5272,
+              2.38228
+            ],
+            [
+              0.34628,
+              0.33625,
+              0.26346,
+              2.40685
+            ],
+            [
+              0.38412,
+              0.36259,
+              0.193,
+              0.41202
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 12.809,
+          "cum_probe_u0_leak_sq": 0.20163,
+          "elapsed_sec": 717.56,
+          "final_avg_acc": 0.87666,
+          "final_avg_acc_delta_vs_track_base": 0.01833,
+          "learning_acc_diag": 0.88333,
+          "mean_fold_alpha": 0.352401,
+          "mean_fold_zero_frac": 0.854391,
+          "mmlu_acc": 0.705,
+          "mmlu_delta_acc_vs_track_base": 0.004,
+          "mmlu_kl_4way_vs_track_base": 0.07085561,
+          "mmlu_kl_vocab_vs_track_base": 0.49897429,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_persistent_master_ef",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": -0.086658,
+          "wikitext2_ppl": 9.250706
+        },
+        "fp8_unfolded_fp32_fixed_r16_svd": {
+          "acc_matrix_4x4": [
+            [
+              0.9,
+              0.86667,
+              0.92667,
+              0.74667
+            ],
+            [
+              0.90667,
+              0.89333,
+              0.92667,
+              0.74667
+            ],
+            [
+              0.90667,
+              0.88667,
+              0.92667,
+              0.75333
+            ],
+            [
+              0.9,
+              0.88667,
+              0.93333,
+              0.82667
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.35886,
+              1.08475,
+              0.59788,
+              2.76325
+            ],
+            [
+              0.32975,
+              0.28454,
+              0.50324,
+              2.28432
+            ],
+            [
+              0.33107,
+              0.27752,
+              0.30205,
+              2.07669
+            ],
+            [
+              0.3207,
+              0.29771,
+              0.23373,
+              0.38922
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.9677,
+          "cum_probe_u0_leak_sq": 5.6411e-15,
+          "elapsed_sec": 276.87,
+          "final_avg_acc": 0.88667,
+          "final_avg_acc_delta_vs_track_base": 0.02833,
+          "learning_acc_diag": 0.88667,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.705,
+          "mmlu_delta_acc_vs_track_base": 0.004,
+          "mmlu_kl_4way_vs_track_base": 0.10560317,
+          "mmlu_kl_vocab_vs_track_base": 0.7036646,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_unfolded_fp32_fixed_r16_svd",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": -0.116742,
+          "wikitext2_ppl": 9.220622
+        }
+      }
+    },
+    "seeds": [
+      44
+    ]
+  },
+  "mmlu_meta": {
+    "choice_token_ids": [
+      362,
+      425,
+      356,
+      422
+    ],
+    "n_items": 1000,
+    "n_subjects": 57,
+    "seed": 42,
+    "selected_orig_idx_sha256": "9ee6470a81b2d975ab69df8fafa9d2ad3dc9fd6623f5728881ef18094f40d45b",
+    "source": "cais/mmlu:all:test"
+  },
+  "model_meta": {
+    "hf_commit_sha": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "hf_token_present": false,
+    "probe_note": "primary_accessible",
+    "requested_model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "resolved_model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "tag": "qwen7b",
+    "used_fallback": false
+  },
+  "runtime": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda_available": true,
+    "cuda_version": "12.6",
+    "cudnn_allow_tf32": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "device_name": "NVIDIA A100-SXM4-40GB",
+    "flash_sdp_enabled": false,
+    "fp8_kv_cache_banned": true,
+    "gpu_name": "NVIDIA A100-SXM4-40GB",
+    "gpu_vram_gb": 39.49,
+    "math_sdp_enabled": true,
+    "matmul_allow_tf32": false,
+    "mem_efficient_sdp_enabled": false,
+    "platform_info": "Linux-6.12.119+-x86_64-with-glibc2.39",
+    "q_chunk": 256,
+    "seed": 42,
+    "torch_version": "2.14.1+cu126",
+    "transformers_version": "5.27.1",
+    "use_deterministic_algorithms": true,
+    "warn_only": false
+  },
+  "wikitext2_meta": {
+    "blocks_sha256": "7c4db3f6a1015d31e839c862fc01f21f1eb15aab3632ec58a6c390677e3240bf",
+    "bos_prepended": false,
+    "bos_token_id": null,
+    "n_blocks": 291,
+    "n_tokens": 297984,
+    "seq_len": 1024,
+    "source": "Salesforce/wikitext:wikitext-2-raw-v1:test"
+  }
+}

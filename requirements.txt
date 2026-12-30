@@ -1,0 +1,13 @@
+# Core dependencies for precision_trap, quickstart_unfolded_bank.py, tables, and figures
+torch>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+
+# Optional HuggingFace dependencies for 7B-9B LLM runners (or: pip install -e ".[hf]")
+# Install a CUDA-matched PyTorch wheel first when running on GPU.
+# transformers>=4.48
+# datasets>=3.0
+# huggingface-hub>=0.26
+# accelerate>=1.0
+# pyyaml>=6.0

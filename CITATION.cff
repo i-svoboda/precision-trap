@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, formal proofs, or experimental artifacts, please cite the companion preprint."
+title: "The Precision Trap in Continual Low-Precision Adaptation"
+type: software
+version: 1.0.0
+date-released: "2026-12-30"
+license: Apache-2.0
+repository-code: "https://github.com/i-svoboda/precision-trap"
+url: "https://github.com/i-svoboda/precision-trap"
+authors:
+  - family-names: Svoboda
+    given-names: Igor
+    affiliation: "Igor Sikorsky Kyiv Polytechnic Institute"
+    orcid: "https://orcid.org/0009-0001-1709-2904"
+keywords:
+  - continual learning
+  - low-precision arithmetic
+  - stochastic rounding
+  - FP8
+  - bfloat16
+  - orthogonal adaptation
+  - LoRA
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "The Precision Trap in Continual Low-Precision Adaptation"
+  authors:
+    - family-names: Svoboda
+      given-names: Igor
+      affiliation: "Igor Sikorsky Kyiv Polytechnic Institute"
+      orcid: "https://orcid.org/0009-0001-1709-2904"
+  year: 2026
+  month: 12
+  url: "https://github.com/i-svoboda/precision-trap"
+  notes: "Preprint"

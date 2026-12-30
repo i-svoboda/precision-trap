@@ -1,0 +1,3458 @@
+{
+  "base_bf16_ref": {
+    "mmlu_acc": 0.791,
+    "wikitext2_ppl": 9.296594
+  },
+  "code_sha256": "1e2207728597799a14fd83ca24fbfd5c6d27b6f5af042d7be48ef53a71e6b779",
+  "mmlu_meta": {
+    "choice_token_ids": [
+      357,
+      417,
+      351,
+      414
+    ],
+    "n_items": 1000,
+    "n_subjects": 57,
+    "seed": 42,
+    "selected_orig_idx_sha256": "9ee6470a81b2d975ab69df8fafa9d2ad3dc9fd6623f5728881ef18094f40d45b",
+    "source": "cais/mmlu:all:test"
+  },
+  "model_meta": {
+    "hf_commit_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "hf_token_present": false,
+    "probe_note": "primary_accessible",
+    "requested_model_id": "Qwen/Qwen3.5-9B",
+    "resolved_model_id": "Qwen/Qwen3.5-9B",
+    "tag": "qwen35_9b",
+    "used_fallback": false
+  },
+  "pillar_c3_cl4_multiseed": {
+    "base_bf16_cl4": {
+      "ag_news": {
+        "acc": 0.58,
+        "choice_nll": 1.06284,
+        "n_correct": 87,
+        "n_total": 150
+      },
+      "arc_challenge": {
+        "acc": 0.94,
+        "choice_nll": 0.13231,
+        "n_correct": 141,
+        "n_total": 150
+      },
+      "boolq": {
+        "acc": 0.89333,
+        "choice_nll": 0.27749,
+        "n_correct": 134,
+        "n_total": 150
+      },
+      "sst2": {
+        "acc": 0.95333,
+        "choice_nll": 0.16822,
+        "n_correct": 143,
+        "n_total": 150
+      }
+    },
+    "base_fp8_cl4": {
+      "ag_news": {
+        "acc": 0.58667,
+        "choice_nll": 1.06203,
+        "n_correct": 88,
+        "n_total": 150
+      },
+      "arc_challenge": {
+        "acc": 0.94,
+        "choice_nll": 0.13426,
+        "n_correct": 141,
+        "n_total": 150
+      },
+      "boolq": {
+        "acc": 0.88667,
+        "choice_nll": 0.27883,
+        "n_correct": 133,
+        "n_total": 150
+      },
+      "sst2": {
+        "acc": 0.95333,
+        "choice_nll": 0.16365,
+        "n_correct": 143,
+        "n_total": 150
+      }
+    },
+    "base_fp8_mmlu_acc": 0.785,
+    "base_fp8_wt2_ppl": 9.458877,
+    "cl4_audit": {
+      "max_seq_len": 224,
+      "n_train": 160,
+      "n_val": 150,
+      "post_select_13gram_overlaps_vs_mmlu_wt2": 0,
+      "tasks": {
+        "ag_news": {
+          "choice_ids": [
+            4196,
+            12798,
+            7773,
+            9670
+          ],
+          "choice_texts": [
+            " World",
+            " Sports",
+            " Business",
+            " Science"
+          ],
+          "rejected_13g": 0,
+          "sample": "Article: The Eyes Are the Window to Hypertension The tiniest blood vessels of the eye can provide a glimpse that may warn of future high blood pressure, Australian researchers report. That finding com"
+        },
+        "arc_challenge": {
+          "choice_ids": [
+            357,
+            417,
+            351,
+            414
+          ],
+          "choice_texts": [
+            " A",
+            " B",
+            " C",
+            " D"
+          ],
+          "rejected_13g": 0,
+          "sample": "Science Question: Which characteristic can a human offspring inherit?\nA. facial scar\nB. blue eyes\nC. long hair\nD. broken leg\nAnswer:"
+        },
+        "boolq": {
+          "choice_ids": [
+            7179,
+            2233
+          ],
+          "choice_texts": [
+            " Yes",
+            " No"
+          ],
+          "rejected_13g": 0,
+          "sample": "Passage: The cougar (Puma concolor), also commonly known as the mountain lion, puma, panther, or catamount, is a large felid of the subfamily Felinae native to the Americas. Its range, from the Canadi"
+        },
+        "sst2": {
+          "choice_ids": [
+            49146,
+            42451
+          ],
+          "choice_texts": [
+            " Negative",
+            " Positive"
+          ],
+          "rejected_13g": 0,
+          "sample": "Review: to the dustbin of history\nClassify the sentiment as Positive or Negative.\nSentiment:"
+        }
+      }
+    },
+    "hyperparams": {
+      "grad_clip": 1.0,
+      "rank": 16,
+      "scale_mult": 2.0,
+      "steps_per_task": 40,
+      "train_bs": 4,
+      "train_lr": 0.0003
+    },
+    "multiseed_summary": {
+      "bf16_persistent_master_faircast_sr": {
+        "bwt_mean": -0.00222,
+        "bwt_std": 0.0048,
+        "final_avg_acc_mean": 0.90611,
+        "final_avg_acc_std": 0.00956,
+        "learning_acc_mean": 0.90778,
+        "learning_acc_std": 0.00698,
+        "mmlu_acc_mean": 0.806,
+        "mmlu_acc_std": 0.00082,
+        "mmlu_kl_4way_mean": 0.170153,
+        "mmlu_kl_vocab_mean": 8.935489,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 0.011417,
+        "wt2_delta_ppl_mean": 0.112403,
+        "zero_frac_mean": 0.0
+      },
+      "bf16_recursive_step_rtn": {
+        "bwt_mean": 0.0,
+        "bwt_std": 0.00314,
+        "final_avg_acc_mean": 0.90834,
+        "final_avg_acc_std": 0.00236,
+        "learning_acc_mean": 0.90833,
+        "learning_acc_std": 0.0,
+        "mmlu_acc_mean": 0.79567,
+        "mmlu_acc_std": 0.00125,
+        "mmlu_kl_4way_mean": 0.033171,
+        "mmlu_kl_vocab_mean": 2.667002,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 0.047213,
+        "wt2_delta_ppl_mean": 0.065328,
+        "zero_frac_mean": 0.944766
+      },
+      "bf16_recursive_step_sr": {
+        "bwt_mean": -0.00148,
+        "bwt_std": 0.00457,
+        "final_avg_acc_mean": 0.89278,
+        "final_avg_acc_std": 0.02957,
+        "learning_acc_mean": 0.89389,
+        "learning_acc_std": 0.02654,
+        "mmlu_acc_mean": 0.807,
+        "mmlu_acc_std": 0.00356,
+        "mmlu_kl_4way_mean": 0.175739,
+        "mmlu_kl_vocab_mean": 9.041363,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 0.18841,
+        "wt2_delta_ppl_mean": 0.122052,
+        "zero_frac_mean": 0.90655
+      },
+      "bf16_task_boundary_rtn": {
+        "bwt_mean": 0.00148,
+        "bwt_std": 0.00105,
+        "final_avg_acc_mean": 0.91055,
+        "final_avg_acc_std": 0.0055,
+        "learning_acc_mean": 0.90944,
+        "learning_acc_std": 0.00478,
+        "mmlu_acc_mean": 0.80233,
+        "mmlu_acc_std": 0.00094,
+        "mmlu_kl_4way_mean": 0.167119,
+        "mmlu_kl_vocab_mean": 9.480119,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 0.018239,
+        "wt2_delta_ppl_mean": 0.144014,
+        "zero_frac_mean": 0.366605
+      },
+      "bf16_task_boundary_sr": {
+        "bwt_mean": -0.00222,
+        "bwt_std": 0.00628,
+        "final_avg_acc_mean": 0.90444,
+        "final_avg_acc_std": 0.01141,
+        "learning_acc_mean": 0.90611,
+        "learning_acc_std": 0.00671,
+        "mmlu_acc_mean": 0.80367,
+        "mmlu_acc_std": 0.00125,
+        "mmlu_kl_4way_mean": 0.160712,
+        "mmlu_kl_vocab_mean": 9.38063,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 0.041189,
+        "wt2_delta_ppl_mean": 0.112794,
+        "zero_frac_mean": 0.336686
+      },
+      "bf16_unfolded_fp32_fixed_r16_kfac": {
+        "bwt_mean": 0.0,
+        "bwt_std": 0.00181,
+        "final_avg_acc_mean": 0.91055,
+        "final_avg_acc_std": 0.00208,
+        "learning_acc_mean": 0.91055,
+        "learning_acc_std": 0.00314,
+        "mmlu_acc_mean": 0.80167,
+        "mmlu_acc_std": 0.00094,
+        "mmlu_kl_4way_mean": 0.148033,
+        "mmlu_kl_vocab_mean": 8.898137,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 2.749e-15,
+        "wt2_delta_ppl_mean": 0.113823,
+        "zero_frac_mean": 0.0
+      },
+      "bf16_unfolded_fp32_fixed_r16_svd": {
+        "bwt_mean": 0.00519,
+        "bwt_std": 0.00378,
+        "final_avg_acc_mean": 0.91167,
+        "final_avg_acc_std": 0.0036,
+        "learning_acc_mean": 0.90778,
+        "learning_acc_std": 0.00157,
+        "mmlu_acc_mean": 0.803,
+        "mmlu_acc_std": 0.00163,
+        "mmlu_kl_4way_mean": 0.153485,
+        "mmlu_kl_vocab_mean": 9.002765,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 2.7408e-15,
+        "wt2_delta_ppl_mean": 0.117249,
+        "zero_frac_mean": 0.0
+      },
+      "bf16_unfolded_fp32_full": {
+        "bwt_mean": -0.0037,
+        "bwt_std": 0.00105,
+        "final_avg_acc_mean": 0.90334,
+        "final_avg_acc_std": 0.01381,
+        "learning_acc_mean": 0.90611,
+        "learning_acc_std": 0.01322,
+        "mmlu_acc_mean": 0.80267,
+        "mmlu_acc_std": 0.00094,
+        "mmlu_kl_4way_mean": 0.16647,
+        "mmlu_kl_vocab_mean": 9.182802,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 2.4813e-14,
+        "wt2_delta_ppl_mean": 0.13143,
+        "zero_frac_mean": 0.0
+      },
+      "fp8_persistent_master_sr": {
+        "bwt_mean": -0.00296,
+        "bwt_std": 0.00277,
+        "final_avg_acc_mean": 0.90667,
+        "final_avg_acc_std": 0.01028,
+        "learning_acc_mean": 0.90889,
+        "learning_acc_std": 0.0082,
+        "mmlu_acc_mean": 0.798,
+        "mmlu_acc_std": 0.00283,
+        "mmlu_kl_4way_mean": 0.18838,
+        "mmlu_kl_vocab_mean": 8.875419,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 0.83697,
+        "wt2_delta_ppl_mean": 0.11282,
+        "zero_frac_mean": 0.0
+      },
+      "fp8_recursive_step_rtn": {
+        "bwt_mean": 0.00148,
+        "bwt_std": 0.00209,
+        "final_avg_acc_mean": 0.88667,
+        "final_avg_acc_std": 0.00136,
+        "learning_acc_mean": 0.88556,
+        "learning_acc_std": 0.00079,
+        "mmlu_acc_mean": 0.78633,
+        "mmlu_acc_std": 0.00047,
+        "mmlu_kl_4way_mean": 0.000806,
+        "mmlu_kl_vocab_mean": 0.017553,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 0.02096,
+        "wt2_delta_ppl_mean": 0.015808,
+        "zero_frac_mean": 0.99564
+      },
+      "fp8_recursive_step_sr": {
+        "bwt_mean": 0.00074,
+        "bwt_std": 0.00755,
+        "final_avg_acc_mean": 0.91889,
+        "final_avg_acc_std": 0.00698,
+        "learning_acc_mean": 0.91833,
+        "learning_acc_std": 0.0036,
+        "mmlu_acc_mean": 0.793,
+        "mmlu_acc_std": 0.00245,
+        "mmlu_kl_4way_mean": 0.192645,
+        "mmlu_kl_vocab_mean": 8.985638,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 3.1388,
+        "wt2_delta_ppl_mean": 0.164849,
+        "zero_frac_mean": 0.99005
+      },
+      "fp8_task_boundary_rtn": {
+        "bwt_mean": 0.00074,
+        "bwt_std": 0.00277,
+        "final_avg_acc_mean": 0.88944,
+        "final_avg_acc_std": 0.00393,
+        "learning_acc_mean": 0.88889,
+        "learning_acc_std": 0.00567,
+        "mmlu_acc_mean": 0.79167,
+        "mmlu_acc_std": 0.00309,
+        "mmlu_kl_4way_mean": 0.023561,
+        "mmlu_kl_vocab_mean": 1.012831,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 0.049731,
+        "wt2_delta_ppl_mean": 0.056647,
+        "zero_frac_mean": 0.923753
+      },
+      "fp8_task_boundary_sr": {
+        "bwt_mean": 0.00593,
+        "bwt_std": 0.01032,
+        "final_avg_acc_mean": 0.91222,
+        "final_avg_acc_std": 0.00875,
+        "learning_acc_mean": 0.90778,
+        "learning_acc_std": 0.00515,
+        "mmlu_acc_mean": 0.796,
+        "mmlu_acc_std": 0.00497,
+        "mmlu_kl_4way_mean": 0.191184,
+        "mmlu_kl_vocab_mean": 9.493323,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 1.8062,
+        "wt2_delta_ppl_mean": 0.166311,
+        "zero_frac_mean": 0.864415
+      },
+      "fp8_unfolded_fp32_fixed_r16_kfac": {
+        "bwt_mean": 0.00148,
+        "bwt_std": 0.00378,
+        "final_avg_acc_mean": 0.91111,
+        "final_avg_acc_std": 0.00393,
+        "learning_acc_mean": 0.91,
+        "learning_acc_std": 0.00136,
+        "mmlu_acc_mean": 0.79633,
+        "mmlu_acc_std": 0.00236,
+        "mmlu_kl_4way_mean": 0.154716,
+        "mmlu_kl_vocab_mean": 8.855418,
+        "n_seeds": 3,
+        "u0_leak_sq_mean": 2.709e-15,
+        "wt2_delta_ppl_mean": 0.122843,
+        "zero_frac_mean": 0.0
+      }
+    },
+    "runs": {
+      "42": {
+        "bf16_persistent_master_faircast_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.75333
+            ],
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.9,
+              0.76667
+            ],
+            [
+              0.95333,
+              0.88667,
+              0.86667,
+              0.87333
+            ]
+          ],
+          "backward_transfer_bwt": -0.00444,
+          "choice_nll_matrix_4x4": [
+            [
+              0.20707,
+              0.27943,
+              0.14174,
+              1.076
+            ],
+            [
+              0.18781,
+              0.23376,
+              0.14645,
+              1.09218
+            ],
+            [
+              0.17939,
+              0.22872,
+              0.32175,
+              1.38015
+            ],
+            [
+              0.16661,
+              0.23395,
+              0.32082,
+              0.44358
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.5502,
+          "cum_probe_u0_leak_sq": 0.011395,
+          "elapsed_sec": 913.68,
+          "final_avg_acc": 0.895,
+          "final_avg_acc_delta_vs_track_base": 0.05334,
+          "learning_acc_diag": 0.89833,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.807,
+          "mmlu_delta_acc_vs_track_base": 0.017,
+          "mmlu_kl_4way_vs_track_base": 0.17129457,
+          "mmlu_kl_vocab_vs_track_base": 8.70512295,
+          "precision_track": "bf16",
+          "regime": "bf16_persistent_master_faircast_sr",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.178731,
+          "wikitext2_ppl": 9.476146
+        },
+        "bf16_recursive_step_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88667,
+              0.94667,
+              0.59333
+            ],
+            [
+              0.94,
+              0.87333,
+              0.95333,
+              0.74
+            ],
+            [
+              0.94667,
+              0.88,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.88,
+              0.95333,
+              0.86667
+            ]
+          ],
+          "backward_transfer_bwt": 0.00445,
+          "choice_nll_matrix_4x4": [
+            [
+              0.17803,
+              0.27659,
+              0.16187,
+              1.08578
+            ],
+            [
+              0.16616,
+              0.27369,
+              0.14897,
+              1.0065
+            ],
+            [
+              0.16284,
+              0.27125,
+              0.16356,
+              1.19795
+            ],
+            [
+              0.15634,
+              0.27385,
+              0.1507,
+              0.39074
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 2.8971,
+          "cum_probe_u0_leak_sq": 0.047446,
+          "elapsed_sec": 290.64,
+          "final_avg_acc": 0.91167,
+          "final_avg_acc_delta_vs_track_base": 0.07,
+          "learning_acc_diag": 0.90833,
+          "mean_fold_alpha": 0.147953,
+          "mean_fold_zero_frac": 0.944259,
+          "mmlu_acc": 0.794,
+          "mmlu_delta_acc_vs_track_base": 0.004,
+          "mmlu_kl_4way_vs_track_base": 0.03487916,
+          "mmlu_kl_vocab_vs_track_base": 2.65070248,
+          "precision_track": "bf16",
+          "regime": "bf16_recursive_step_rtn",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.082611,
+          "wikitext2_ppl": 9.380026
+        },
+        "bf16_recursive_step_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.88667,
+              0.95333,
+              0.75333
+            ],
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.89333,
+              0.76
+            ],
+            [
+              0.95333,
+              0.88667,
+              0.85333,
+              0.71333
+            ]
+          ],
+          "backward_transfer_bwt": -0.00667,
+          "choice_nll_matrix_4x4": [
+            [
+              0.20626,
+              0.28255,
+              0.14615,
+              1.07265
+            ],
+            [
+              0.18794,
+              0.22987,
+              0.14549,
+              1.09068
+            ],
+            [
+              0.18148,
+              0.2277,
+              0.34593,
+              1.3567
+            ],
+            [
+              0.1673,
+              0.23243,
+              0.34817,
+              0.55685
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 16.771,
+          "cum_probe_u0_leak_sq": 0.18978,
+          "elapsed_sec": 439.92,
+          "final_avg_acc": 0.85167,
+          "final_avg_acc_delta_vs_track_base": 0.01,
+          "learning_acc_diag": 0.85667,
+          "mean_fold_alpha": 0.999945,
+          "mean_fold_zero_frac": 0.906176,
+          "mmlu_acc": 0.805,
+          "mmlu_delta_acc_vs_track_base": 0.015,
+          "mmlu_kl_4way_vs_track_base": 0.1805827,
+          "mmlu_kl_vocab_vs_track_base": 8.81231308,
+          "precision_track": "bf16",
+          "regime": "bf16_recursive_step_sr",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.21527,
+          "wikitext2_ppl": 9.512685
+        },
+        "bf16_task_boundary_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.74667
+            ],
+            [
+              0.93333,
+              0.88667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.88667,
+              0.93333,
+              0.76667
+            ],
+            [
+              0.95333,
+              0.88667,
+              0.91333,
+              0.86
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.19455,
+              0.27692,
+              0.14692,
+              1.07823
+            ],
+            [
+              0.17393,
+              0.23317,
+              0.14761,
+              1.12117
+            ],
+            [
+              0.16755,
+              0.22709,
+              0.30833,
+              1.43605
+            ],
+            [
+              0.15798,
+              0.23255,
+              0.28628,
+              0.41452
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.937,
+          "cum_probe_u0_leak_sq": 0.018095,
+          "elapsed_sec": 231.58,
+          "final_avg_acc": 0.90333,
+          "final_avg_acc_delta_vs_track_base": 0.06167,
+          "learning_acc_diag": 0.90333,
+          "mean_fold_alpha": 0.970495,
+          "mean_fold_zero_frac": 0.369575,
+          "mmlu_acc": 0.801,
+          "mmlu_delta_acc_vs_track_base": 0.011,
+          "mmlu_kl_4way_vs_track_base": 0.17353682,
+          "mmlu_kl_vocab_vs_track_base": 9.22770977,
+          "precision_track": "bf16",
+          "regime": "bf16_task_boundary_rtn",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.178607,
+          "wikitext2_ppl": 9.476022
+        },
+        "bf16_task_boundary_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.74
+            ],
+            [
+              0.94,
+              0.88,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.92667,
+              0.76667
+            ],
+            [
+              0.95333,
+              0.87333,
+              0.88,
+              0.84667
+            ]
+          ],
+          "backward_transfer_bwt": -0.01111,
+          "choice_nll_matrix_4x4": [
+            [
+              0.19509,
+              0.27967,
+              0.14453,
+              1.08581
+            ],
+            [
+              0.17276,
+              0.23464,
+              0.15051,
+              1.12109
+            ],
+            [
+              0.16916,
+              0.22525,
+              0.32951,
+              1.44539
+            ],
+            [
+              0.15292,
+              0.23385,
+              0.31325,
+              0.47901
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 10.29,
+          "cum_probe_u0_leak_sq": 0.04105,
+          "elapsed_sec": 236.62,
+          "final_avg_acc": 0.88833,
+          "final_avg_acc_delta_vs_track_base": 0.04667,
+          "learning_acc_diag": 0.89667,
+          "mean_fold_alpha": 0.999997,
+          "mean_fold_zero_frac": 0.338825,
+          "mmlu_acc": 0.805,
+          "mmlu_delta_acc_vs_track_base": 0.015,
+          "mmlu_kl_4way_vs_track_base": 0.16844745,
+          "mmlu_kl_vocab_vs_track_base": 9.31476307,
+          "precision_track": "bf16",
+          "regime": "bf16_task_boundary_sr",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.161846,
+          "wikitext2_ppl": 9.459261
+        },
+        "bf16_unfolded_fp32_fixed_r16_kfac": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.74667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.92,
+              0.76667
+            ],
+            [
+              0.95333,
+              0.88667,
+              0.9,
+              0.89333
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.19488,
+              0.28024,
+              0.14493,
+              1.07761
+            ],
+            [
+              0.17256,
+              0.23279,
+              0.15036,
+              1.07227
+            ],
+            [
+              0.1659,
+              0.22927,
+              0.26873,
+              1.36101
+            ],
+            [
+              0.15087,
+              0.23547,
+              0.26028,
+              0.38707
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.362,
+          "cum_probe_u0_leak_sq": 2.7214e-15,
+          "elapsed_sec": 328.9,
+          "final_avg_acc": 0.90833,
+          "final_avg_acc_delta_vs_track_base": 0.06667,
+          "learning_acc_diag": 0.90833,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.801,
+          "mmlu_delta_acc_vs_track_base": 0.011,
+          "mmlu_kl_4way_vs_track_base": 0.15753332,
+          "mmlu_kl_vocab_vs_track_base": 8.73649311,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_fixed_r16_kfac",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.155178,
+          "wikitext2_ppl": 9.452593
+        },
+        "bf16_unfolded_fp32_fixed_r16_svd": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.74667
+            ],
+            [
+              0.94667,
+              0.88667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.88667,
+              0.92,
+              0.76667
+            ],
+            [
+              0.95333,
+              0.88667,
+              0.9,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.19488,
+              0.28024,
+              0.14493,
+              1.07761
+            ],
+            [
+              0.16661,
+              0.23122,
+              0.14878,
+              1.07739
+            ],
+            [
+              0.16462,
+              0.22907,
+              0.27415,
+              1.35107
+            ],
+            [
+              0.1537,
+              0.23559,
+              0.26172,
+              0.38502
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.4421,
+          "cum_probe_u0_leak_sq": 2.7569e-15,
+          "elapsed_sec": 326.85,
+          "final_avg_acc": 0.90667,
+          "final_avg_acc_delta_vs_track_base": 0.065,
+          "learning_acc_diag": 0.90667,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.805,
+          "mmlu_delta_acc_vs_track_base": 0.015,
+          "mmlu_kl_4way_vs_track_base": 0.1578687,
+          "mmlu_kl_vocab_vs_track_base": 8.79102421,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_fixed_r16_svd",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.160057,
+          "wikitext2_ppl": 9.457472
+        },
+        "bf16_unfolded_fp32_full": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.74667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.88667,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.88667,
+              0.86,
+              0.84667
+            ]
+          ],
+          "backward_transfer_bwt": -0.00444,
+          "choice_nll_matrix_4x4": [
+            [
+              0.19306,
+              0.28157,
+              0.14616,
+              1.07107
+            ],
+            [
+              0.17798,
+              0.23191,
+              0.14939,
+              1.08346
+            ],
+            [
+              0.17276,
+              0.22869,
+              0.3374,
+              1.3285
+            ],
+            [
+              0.16035,
+              0.23034,
+              0.34643,
+              0.46359
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.0887,
+          "cum_probe_u0_leak_sq": 2.4401e-14,
+          "elapsed_sec": 537.63,
+          "final_avg_acc": 0.885,
+          "final_avg_acc_delta_vs_track_base": 0.04334,
+          "learning_acc_diag": 0.88833,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.802,
+          "mmlu_delta_acc_vs_track_base": 0.012,
+          "mmlu_kl_4way_vs_track_base": 0.17220005,
+          "mmlu_kl_vocab_vs_track_base": 9.0856514,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_full",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.203582,
+          "wikitext2_ppl": 9.500997
+        },
+        "fp8_persistent_master_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.94667,
+              0.74667
+            ],
+            [
+              0.94,
+              0.89333,
+              0.96,
+              0.76667
+            ],
+            [
+              0.94,
+              0.89333,
+              0.91333,
+              0.76
+            ],
+            [
+              0.94,
+              0.89333,
+              0.88667,
+              0.85333
+            ]
+          ],
+          "backward_transfer_bwt": -0.00666,
+          "choice_nll_matrix_4x4": [
+            [
+              0.19904,
+              0.28189,
+              0.14442,
+              1.1182
+            ],
+            [
+              0.18081,
+              0.23483,
+              0.14346,
+              1.13272
+            ],
+            [
+              0.18875,
+              0.22696,
+              0.2938,
+              1.3901
+            ],
+            [
+              0.15988,
+              0.23205,
+              0.28778,
+              0.45704
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 46.791,
+          "cum_probe_u0_leak_sq": 0.83651,
+          "elapsed_sec": 929.79,
+          "final_avg_acc": 0.89333,
+          "final_avg_acc_delta_vs_track_base": 0.05166,
+          "learning_acc_diag": 0.89833,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.796,
+          "mmlu_delta_acc_vs_track_base": 0.011,
+          "mmlu_kl_4way_vs_track_base": 0.17423888,
+          "mmlu_kl_vocab_vs_track_base": 8.81243324,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_persistent_master_sr",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.258889,
+          "wikitext2_ppl": 9.717766
+        },
+        "fp8_recursive_step_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88667,
+              0.94667,
+              0.6
+            ],
+            [
+              0.93333,
+              0.88667,
+              0.94667,
+              0.64667
+            ],
+            [
+              0.94,
+              0.87333,
+              0.95333,
+              0.68667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.76
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.13111,
+              0.27815,
+              0.16377,
+              1.05227
+            ],
+            [
+              0.131,
+              0.27625,
+              0.16057,
+              1.01754
+            ],
+            [
+              0.13236,
+              0.28024,
+              0.14686,
+              0.98072
+            ],
+            [
+              0.13191,
+              0.2781,
+              0.14738,
+              0.87028
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 0.91203,
+          "cum_probe_u0_leak_sq": 0.020916,
+          "elapsed_sec": 283.5,
+          "final_avg_acc": 0.885,
+          "final_avg_acc_delta_vs_track_base": 0.04333,
+          "learning_acc_diag": 0.885,
+          "mean_fold_alpha": 0.011164,
+          "mean_fold_zero_frac": 0.99565,
+          "mmlu_acc": 0.787,
+          "mmlu_delta_acc_vs_track_base": 0.002,
+          "mmlu_kl_4way_vs_track_base": 0.00078799,
+          "mmlu_kl_vocab_vs_track_base": 0.01549277,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_recursive_step_rtn",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.003484,
+          "wikitext2_ppl": 9.462361
+        },
+        "fp8_recursive_step_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.9,
+              0.95333,
+              0.71333
+            ],
+            [
+              0.94,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.9,
+              0.93333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.9,
+              0.92667,
+              0.88
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.21076,
+              0.28774,
+              0.14465,
+              1.11455
+            ],
+            [
+              0.19226,
+              0.23861,
+              0.14569,
+              1.13135
+            ],
+            [
+              0.18013,
+              0.23214,
+              0.28312,
+              1.50295
+            ],
+            [
+              0.16481,
+              0.24067,
+              0.25424,
+              0.44213
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 153.1,
+          "cum_probe_u0_leak_sq": 3.1581,
+          "elapsed_sec": 455.41,
+          "final_avg_acc": 0.91167,
+          "final_avg_acc_delta_vs_track_base": 0.07,
+          "learning_acc_diag": 0.91333,
+          "mean_fold_alpha": 0.999985,
+          "mean_fold_zero_frac": 0.990012,
+          "mmlu_acc": 0.793,
+          "mmlu_delta_acc_vs_track_base": 0.008,
+          "mmlu_kl_4way_vs_track_base": 0.17877617,
+          "mmlu_kl_vocab_vs_track_base": 8.93878651,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_recursive_step_sr",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.154263,
+          "wikitext2_ppl": 9.61314
+        },
+        "fp8_task_boundary_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88,
+              0.95333,
+              0.61333
+            ],
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.73333
+            ],
+            [
+              0.93333,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.8
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.16492,
+              0.2799,
+              0.15886,
+              1.07627
+            ],
+            [
+              0.15805,
+              0.26347,
+              0.14618,
+              1.00548
+            ],
+            [
+              0.15217,
+              0.2585,
+              0.1578,
+              1.04958
+            ],
+            [
+              0.14861,
+              0.25977,
+              0.15011,
+              0.58979
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 2.705,
+          "cum_probe_u0_leak_sq": 0.049941,
+          "elapsed_sec": 188.23,
+          "final_avg_acc": 0.895,
+          "final_avg_acc_delta_vs_track_base": 0.05333,
+          "learning_acc_diag": 0.89667,
+          "mean_fold_alpha": 0.202889,
+          "mean_fold_zero_frac": 0.923428,
+          "mmlu_acc": 0.789,
+          "mmlu_delta_acc_vs_track_base": 0.004,
+          "mmlu_kl_4way_vs_track_base": 0.02610822,
+          "mmlu_kl_vocab_vs_track_base": 1.15433824,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_task_boundary_rtn",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.06984,
+          "wikitext2_ppl": 9.528717
+        },
+        "fp8_task_boundary_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.71333
+            ],
+            [
+              0.94,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.9,
+              0.92667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.92,
+              0.85333
+            ]
+          ],
+          "backward_transfer_bwt": -0.00444,
+          "choice_nll_matrix_4x4": [
+            [
+              0.22247,
+              0.28814,
+              0.14733,
+              1.14199
+            ],
+            [
+              0.19203,
+              0.23967,
+              0.1467,
+              1.17974
+            ],
+            [
+              0.18227,
+              0.23433,
+              0.3108,
+              1.50358
+            ],
+            [
+              0.16994,
+              0.2398,
+              0.27036,
+              0.4594
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 91.833,
+          "cum_probe_u0_leak_sq": 1.8011,
+          "elapsed_sec": 191.58,
+          "final_avg_acc": 0.9,
+          "final_avg_acc_delta_vs_track_base": 0.05833,
+          "learning_acc_diag": 0.90333,
+          "mean_fold_alpha": 1.000066,
+          "mean_fold_zero_frac": 0.864948,
+          "mmlu_acc": 0.792,
+          "mmlu_delta_acc_vs_track_base": 0.007,
+          "mmlu_kl_4way_vs_track_base": 0.19649717,
+          "mmlu_kl_vocab_vs_track_base": 9.74872398,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_task_boundary_sr",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.172719,
+          "wikitext2_ppl": 9.631596
+        },
+        "fp8_unfolded_fp32_fixed_r16_kfac": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.71333
+            ],
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.92,
+              0.76667
+            ],
+            [
+              0.94,
+              0.87333,
+              0.92,
+              0.9
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.21672,
+              0.28536,
+              0.14198,
+              1.13991
+            ],
+            [
+              0.19016,
+              0.2318,
+              0.14315,
+              1.1153
+            ],
+            [
+              0.1804,
+              0.22578,
+              0.27544,
+              1.45341
+            ],
+            [
+              0.16833,
+              0.23605,
+              0.24305,
+              0.382
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.3113,
+          "cum_probe_u0_leak_sq": 2.6931e-15,
+          "elapsed_sec": 530.37,
+          "final_avg_acc": 0.90833,
+          "final_avg_acc_delta_vs_track_base": 0.06666,
+          "learning_acc_diag": 0.91,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.793,
+          "mmlu_delta_acc_vs_track_base": 0.008,
+          "mmlu_kl_4way_vs_track_base": 0.16113678,
+          "mmlu_kl_vocab_vs_track_base": 8.82173443,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_unfolded_fp32_fixed_r16_kfac",
+          "seed": 42,
+          "wikitext2_delta_ppl_vs_track_base": 0.187132,
+          "wikitext2_ppl": 9.646009
+        }
+      },
+      "43": {
+        "bf16_persistent_master_faircast_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.61333
+            ],
+            [
+              0.93333,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.90667,
+              0.94,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.90667,
+              0.94667,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": 0.00445,
+          "choice_nll_matrix_4x4": [
+            [
+              0.3814,
+              0.29082,
+              0.15817,
+              1.20122
+            ],
+            [
+              0.23776,
+              0.25395,
+              0.15038,
+              1.09458
+            ],
+            [
+              0.22279,
+              0.24511,
+              0.2112,
+              1.80258
+            ],
+            [
+              0.18953,
+              0.25091,
+              0.16639,
+              0.34285
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.651,
+          "cum_probe_u0_leak_sq": 0.01141,
+          "elapsed_sec": 1147.11,
+          "final_avg_acc": 0.91834,
+          "final_avg_acc_delta_vs_track_base": 0.07667,
+          "learning_acc_diag": 0.915,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.805,
+          "mmlu_delta_acc_vs_track_base": 0.015,
+          "mmlu_kl_4way_vs_track_base": 0.23303275,
+          "mmlu_kl_vocab_vs_track_base": 10.4112854,
+          "precision_track": "bf16",
+          "regime": "bf16_persistent_master_faircast_sr",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.119629,
+          "wikitext2_ppl": 9.417044
+        },
+        "bf16_recursive_step_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.94667,
+              0.88667,
+              0.94667,
+              0.6
+            ],
+            [
+              0.94667,
+              0.88,
+              0.95333,
+              0.75333
+            ],
+            [
+              0.94667,
+              0.87333,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.88,
+              0.94667,
+              0.85333
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.16701,
+              0.2778,
+              0.16212,
+              1.09188
+            ],
+            [
+              0.15702,
+              0.26062,
+              0.15208,
+              0.9869
+            ],
+            [
+              0.1587,
+              0.26059,
+              0.22194,
+              1.29593
+            ],
+            [
+              0.14614,
+              0.25879,
+              0.20102,
+              0.39095
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 2.997,
+          "cum_probe_u0_leak_sq": 0.049305,
+          "elapsed_sec": 294.57,
+          "final_avg_acc": 0.90667,
+          "final_avg_acc_delta_vs_track_base": 0.065,
+          "learning_acc_diag": 0.90833,
+          "mean_fold_alpha": 0.148841,
+          "mean_fold_zero_frac": 0.943866,
+          "mmlu_acc": 0.796,
+          "mmlu_delta_acc_vs_track_base": 0.006,
+          "mmlu_kl_4way_vs_track_base": 0.03620801,
+          "mmlu_kl_vocab_vs_track_base": 2.76386428,
+          "precision_track": "bf16",
+          "regime": "bf16_recursive_step_rtn",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.061824,
+          "wikitext2_ppl": 9.359239
+        },
+        "bf16_recursive_step_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.92667,
+              0.88667,
+              0.95333,
+              0.60667
+            ],
+            [
+              0.93333,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.9,
+              0.95333,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": 0.00444,
+          "choice_nll_matrix_4x4": [
+            [
+              0.33074,
+              0.2858,
+              0.15905,
+              1.19098
+            ],
+            [
+              0.22181,
+              0.25206,
+              0.14983,
+              1.09454
+            ],
+            [
+              0.21061,
+              0.24547,
+              0.19003,
+              1.86212
+            ],
+            [
+              0.1778,
+              0.2531,
+              0.15279,
+              0.33951
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 16.841,
+          "cum_probe_u0_leak_sq": 0.18832,
+          "elapsed_sec": 439.45,
+          "final_avg_acc": 0.92,
+          "final_avg_acc_delta_vs_track_base": 0.07834,
+          "learning_acc_diag": 0.91667,
+          "mean_fold_alpha": 1.000049,
+          "mean_fold_zero_frac": 0.906543,
+          "mmlu_acc": 0.812,
+          "mmlu_delta_acc_vs_track_base": 0.022,
+          "mmlu_kl_4way_vs_track_base": 0.23665597,
+          "mmlu_kl_vocab_vs_track_base": 10.58067894,
+          "precision_track": "bf16",
+          "regime": "bf16_recursive_step_sr",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.107487,
+          "wikitext2_ppl": 9.404902
+        },
+        "bf16_task_boundary_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.92667,
+              0.88667,
+              0.95333,
+              0.62667
+            ],
+            [
+              0.93333,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.9,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": 0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.2272,
+              0.28452,
+              0.15912,
+              1.14818
+            ],
+            [
+              0.172,
+              0.24977,
+              0.15506,
+              1.09757
+            ],
+            [
+              0.1701,
+              0.24032,
+              0.17374,
+              1.83263
+            ],
+            [
+              0.15642,
+              0.25158,
+              0.14482,
+              0.33731
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 9.202,
+          "cum_probe_u0_leak_sq": 0.018226,
+          "elapsed_sec": 233.46,
+          "final_avg_acc": 0.91666,
+          "final_avg_acc_delta_vs_track_base": 0.075,
+          "learning_acc_diag": 0.915,
+          "mean_fold_alpha": 0.971247,
+          "mean_fold_zero_frac": 0.365332,
+          "mmlu_acc": 0.803,
+          "mmlu_delta_acc_vs_track_base": 0.013,
+          "mmlu_kl_4way_vs_track_base": 0.20024054,
+          "mmlu_kl_vocab_vs_track_base": 10.65622425,
+          "precision_track": "bf16",
+          "regime": "bf16_task_boundary_rtn",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.180602,
+          "wikitext2_ppl": 9.478017
+        },
+        "bf16_task_boundary_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.92667,
+              0.9,
+              0.95333,
+              0.63333
+            ],
+            [
+              0.93333,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.90667,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.87333
+            ]
+          ],
+          "backward_transfer_bwt": 0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.22632,
+              0.28511,
+              0.1549,
+              1.16446
+            ],
+            [
+              0.17215,
+              0.2531,
+              0.15653,
+              1.10908
+            ],
+            [
+              0.1759,
+              0.24526,
+              0.18743,
+              1.75803
+            ],
+            [
+              0.15997,
+              0.25261,
+              0.14895,
+              0.34897
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 10.417,
+          "cum_probe_u0_leak_sq": 0.041095,
+          "elapsed_sec": 246.72,
+          "final_avg_acc": 0.91333,
+          "final_avg_acc_delta_vs_track_base": 0.07166,
+          "learning_acc_diag": 0.91167,
+          "mean_fold_alpha": 0.999983,
+          "mean_fold_zero_frac": 0.33736,
+          "mmlu_acc": 0.802,
+          "mmlu_delta_acc_vs_track_base": 0.012,
+          "mmlu_kl_4way_vs_track_base": 0.19411869,
+          "mmlu_kl_vocab_vs_track_base": 10.51744366,
+          "precision_track": "bf16",
+          "regime": "bf16_task_boundary_sr",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.120412,
+          "wikitext2_ppl": 9.417827
+        },
+        "bf16_unfolded_fp32_fixed_r16_kfac": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.96,
+              0.62667
+            ],
+            [
+              0.93333,
+              0.90667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.90667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.9,
+              0.95333,
+              0.86667
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.24257,
+              0.28587,
+              0.15628,
+              1.15544
+            ],
+            [
+              0.17398,
+              0.25414,
+              0.15224,
+              1.08095
+            ],
+            [
+              0.17146,
+              0.24833,
+              0.19165,
+              1.77095
+            ],
+            [
+              0.15794,
+              0.25602,
+              0.16076,
+              0.34438
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.5737,
+          "cum_probe_u0_leak_sq": 2.8346e-15,
+          "elapsed_sec": 328.47,
+          "final_avg_acc": 0.91333,
+          "final_avg_acc_delta_vs_track_base": 0.07167,
+          "learning_acc_diag": 0.915,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.801,
+          "mmlu_delta_acc_vs_track_base": 0.011,
+          "mmlu_kl_4way_vs_track_base": 0.193775,
+          "mmlu_kl_vocab_vs_track_base": 10.09312725,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_fixed_r16_kfac",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.146272,
+          "wikitext2_ppl": 9.443687
+        },
+        "bf16_unfolded_fp32_fixed_r16_svd": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.96,
+              0.62667
+            ],
+            [
+              0.93333,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.90667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.91333,
+              0.95333,
+              0.85333
+            ]
+          ],
+          "backward_transfer_bwt": 0.00667,
+          "choice_nll_matrix_4x4": [
+            [
+              0.24257,
+              0.28587,
+              0.15628,
+              1.15544
+            ],
+            [
+              0.17637,
+              0.25527,
+              0.15118,
+              1.07632
+            ],
+            [
+              0.17545,
+              0.24855,
+              0.18187,
+              1.72716
+            ],
+            [
+              0.1565,
+              0.25486,
+              0.16983,
+              0.34237
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.6535,
+          "cum_probe_u0_leak_sq": 2.8346e-15,
+          "elapsed_sec": 330.38,
+          "final_avg_acc": 0.915,
+          "final_avg_acc_delta_vs_track_base": 0.07333,
+          "learning_acc_diag": 0.91,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.803,
+          "mmlu_delta_acc_vs_track_base": 0.013,
+          "mmlu_kl_4way_vs_track_base": 0.1931735,
+          "mmlu_kl_vocab_vs_track_base": 10.10802937,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_fixed_r16_svd",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.146051,
+          "wikitext2_ppl": 9.443466
+        },
+        "bf16_unfolded_fp32_full": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.95333,
+              0.62667
+            ],
+            [
+              0.93333,
+              0.91333,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.90667,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.90667,
+              0.94667,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.24669,
+              0.28261,
+              0.1539,
+              1.15339
+            ],
+            [
+              0.18761,
+              0.25337,
+              0.15026,
+              1.07979
+            ],
+            [
+              0.18482,
+              0.24307,
+              0.16469,
+              1.76892
+            ],
+            [
+              0.17132,
+              0.25351,
+              0.1437,
+              0.33511
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.3922,
+          "cum_probe_u0_leak_sq": 2.552e-14,
+          "elapsed_sec": 329.97,
+          "final_avg_acc": 0.91834,
+          "final_avg_acc_delta_vs_track_base": 0.07667,
+          "learning_acc_diag": 0.92,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.802,
+          "mmlu_delta_acc_vs_track_base": 0.012,
+          "mmlu_kl_4way_vs_track_base": 0.21526957,
+          "mmlu_kl_vocab_vs_track_base": 10.3836937,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_full",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.172117,
+          "wikitext2_ppl": 9.469532
+        },
+        "fp8_persistent_master_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.89333,
+              0.94667,
+              0.54
+            ],
+            [
+              0.92667,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.92667,
+              0.90667,
+              0.95333,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.25672,
+              0.29235,
+              0.15992,
+              1.36646
+            ],
+            [
+              0.18793,
+              0.24637,
+              0.15214,
+              1.11506
+            ],
+            [
+              0.19482,
+              0.24255,
+              0.19913,
+              1.74631
+            ],
+            [
+              0.1804,
+              0.24502,
+              0.161,
+              0.35035
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 47.45,
+          "cum_probe_u0_leak_sq": 0.84364,
+          "elapsed_sec": 955.53,
+          "final_avg_acc": 0.91834,
+          "final_avg_acc_delta_vs_track_base": 0.07667,
+          "learning_acc_diag": 0.91833,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.802,
+          "mmlu_delta_acc_vs_track_base": 0.017,
+          "mmlu_kl_4way_vs_track_base": 0.22408389,
+          "mmlu_kl_vocab_vs_track_base": 10.21316814,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_persistent_master_sr",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.117982,
+          "wikitext2_ppl": 9.576859
+        },
+        "fp8_recursive_step_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.94667,
+              0.87333,
+              0.95333,
+              0.58667
+            ],
+            [
+              0.94667,
+              0.88667,
+              0.94667,
+              0.63333
+            ],
+            [
+              0.94667,
+              0.88,
+              0.95333,
+              0.69333
+            ],
+            [
+              0.94667,
+              0.88667,
+              0.95333,
+              0.76
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.13119,
+              0.28093,
+              0.16383,
+              1.05181
+            ],
+            [
+              0.13092,
+              0.28066,
+              0.16079,
+              1.02396
+            ],
+            [
+              0.13116,
+              0.27902,
+              0.14628,
+              0.98666
+            ],
+            [
+              0.1316,
+              0.27717,
+              0.14595,
+              0.87405
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 0.90837,
+          "cum_probe_u0_leak_sq": 0.020726,
+          "elapsed_sec": 512.16,
+          "final_avg_acc": 0.88667,
+          "final_avg_acc_delta_vs_track_base": 0.045,
+          "learning_acc_diag": 0.88667,
+          "mean_fold_alpha": 0.011209,
+          "mean_fold_zero_frac": 0.995627,
+          "mmlu_acc": 0.786,
+          "mmlu_delta_acc_vs_track_base": 0.001,
+          "mmlu_kl_4way_vs_track_base": 0.00076467,
+          "mmlu_kl_vocab_vs_track_base": 0.01585382,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_recursive_step_rtn",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.028543,
+          "wikitext2_ppl": 9.48742
+        },
+        "fp8_recursive_step_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.9,
+              0.94667,
+              0.6
+            ],
+            [
+              0.94667,
+              0.90667,
+              0.96,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.91333,
+              0.94,
+              0.76667
+            ],
+            [
+              0.95333,
+              0.92,
+              0.94,
+              0.9
+            ]
+          ],
+          "backward_transfer_bwt": 0.01111,
+          "choice_nll_matrix_4x4": [
+            [
+              0.32694,
+              0.28451,
+              0.15729,
+              1.24535
+            ],
+            [
+              0.2278,
+              0.25037,
+              0.15098,
+              1.15957
+            ],
+            [
+              0.21102,
+              0.24093,
+              0.18422,
+              1.82903
+            ],
+            [
+              0.17306,
+              0.24867,
+              0.15139,
+              0.33342
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 153.75,
+          "cum_probe_u0_leak_sq": 3.1599,
+          "elapsed_sec": 465.3,
+          "final_avg_acc": 0.92833,
+          "final_avg_acc_delta_vs_track_base": 0.08666,
+          "learning_acc_diag": 0.92,
+          "mean_fold_alpha": 1.000076,
+          "mean_fold_zero_frac": 0.989973,
+          "mmlu_acc": 0.796,
+          "mmlu_delta_acc_vs_track_base": 0.011,
+          "mmlu_kl_4way_vs_track_base": 0.26140925,
+          "mmlu_kl_vocab_vs_track_base": 10.20510197,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_recursive_step_sr",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.107731,
+          "wikitext2_ppl": 9.566608
+        },
+        "fp8_task_boundary_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.88667,
+              0.94667,
+              0.59333
+            ],
+            [
+              0.93333,
+              0.88,
+              0.95333,
+              0.72
+            ],
+            [
+              0.93333,
+              0.89333,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.94667,
+              0.77333
+            ]
+          ],
+          "backward_transfer_bwt": 0.00445,
+          "choice_nll_matrix_4x4": [
+            [
+              0.15468,
+              0.28004,
+              0.16034,
+              1.09218
+            ],
+            [
+              0.14785,
+              0.25617,
+              0.15094,
+              1.02049
+            ],
+            [
+              0.14699,
+              0.25468,
+              0.14001,
+              1.13306
+            ],
+            [
+              0.1428,
+              0.25466,
+              0.13694,
+              0.79201
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 2.7752,
+          "cum_probe_u0_leak_sq": 0.051422,
+          "elapsed_sec": 198.46,
+          "final_avg_acc": 0.88667,
+          "final_avg_acc_delta_vs_track_base": 0.045,
+          "learning_acc_diag": 0.88333,
+          "mean_fold_alpha": 0.201623,
+          "mean_fold_zero_frac": 0.9235,
+          "mmlu_acc": 0.796,
+          "mmlu_delta_acc_vs_track_base": 0.011,
+          "mmlu_kl_4way_vs_track_base": 0.02992618,
+          "mmlu_kl_vocab_vs_track_base": 1.07478535,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_task_boundary_rtn",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.064299,
+          "wikitext2_ppl": 9.523176
+        },
+        "fp8_task_boundary_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.92667,
+              0.89333,
+              0.95333,
+              0.59333
+            ],
+            [
+              0.92667,
+              0.9,
+              0.96,
+              0.76667
+            ],
+            [
+              0.92667,
+              0.90667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.92667,
+              0.91333,
+              0.94667,
+              0.88
+            ]
+          ],
+          "backward_transfer_bwt": 0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.27327,
+              0.28859,
+              0.15149,
+              1.24109
+            ],
+            [
+              0.20761,
+              0.24973,
+              0.15004,
+              1.1599
+            ],
+            [
+              0.21521,
+              0.24242,
+              0.17926,
+              1.76933
+            ],
+            [
+              0.196,
+              0.24978,
+              0.15588,
+              0.3293
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 93.065,
+          "cum_probe_u0_leak_sq": 1.8218,
+          "elapsed_sec": 203.18,
+          "final_avg_acc": 0.91667,
+          "final_avg_acc_delta_vs_track_base": 0.075,
+          "learning_acc_diag": 0.915,
+          "mean_fold_alpha": 1.00007,
+          "mean_fold_zero_frac": 0.863494,
+          "mmlu_acc": 0.803,
+          "mmlu_delta_acc_vs_track_base": 0.018,
+          "mmlu_kl_4way_vs_track_base": 0.22515216,
+          "mmlu_kl_vocab_vs_track_base": 10.45972061,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_task_boundary_sr",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.250093,
+          "wikitext2_ppl": 9.70897
+        },
+        "fp8_unfolded_fp32_fixed_r16_kfac": {
+          "acc_matrix_4x4": [
+            [
+              0.92667,
+              0.88667,
+              0.95333,
+              0.6
+            ],
+            [
+              0.92667,
+              0.9,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.92667,
+              0.91333,
+              0.94,
+              0.76667
+            ],
+            [
+              0.92667,
+              0.9,
+              0.94,
+              0.86667
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.30548,
+              0.28652,
+              0.15474,
+              1.20497
+            ],
+            [
+              0.20956,
+              0.25309,
+              0.15356,
+              1.09656
+            ],
+            [
+              0.19559,
+              0.24804,
+              0.16289,
+              1.64733
+            ],
+            [
+              0.1804,
+              0.25437,
+              0.14671,
+              0.35028
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.4553,
+          "cum_probe_u0_leak_sq": 2.7793e-15,
+          "elapsed_sec": 322.92,
+          "final_avg_acc": 0.90834,
+          "final_avg_acc_delta_vs_track_base": 0.06667,
+          "learning_acc_diag": 0.90834,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.798,
+          "mmlu_delta_acc_vs_track_base": 0.013,
+          "mmlu_kl_4way_vs_track_base": 0.18930535,
+          "mmlu_kl_vocab_vs_track_base": 10.12694836,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_unfolded_fp32_fixed_r16_kfac",
+          "seed": 43,
+          "wikitext2_delta_ppl_vs_track_base": 0.164005,
+          "wikitext2_ppl": 9.622882
+        }
+      },
+      "44": {
+        "bf16_persistent_master_faircast_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88667,
+              0.96,
+              0.62667
+            ],
+            [
+              0.94,
+              0.88,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.94,
+              0.76667
+            ],
+            [
+              0.94,
+              0.87333,
+              0.92667,
+              0.88
+            ]
+          ],
+          "backward_transfer_bwt": -0.00667,
+          "choice_nll_matrix_4x4": [
+            [
+              0.38635,
+              0.28175,
+              0.15337,
+              1.09766
+            ],
+            [
+              0.2318,
+              0.29754,
+              0.15715,
+              1.04407
+            ],
+            [
+              0.21004,
+              0.28327,
+              0.1469,
+              1.41418
+            ],
+            [
+              0.1652,
+              0.29678,
+              0.15359,
+              0.31942
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.3127,
+          "cum_probe_u0_leak_sq": 0.011447,
+          "elapsed_sec": 933.77,
+          "final_avg_acc": 0.905,
+          "final_avg_acc_delta_vs_track_base": 0.06334,
+          "learning_acc_diag": 0.91,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.806,
+          "mmlu_delta_acc_vs_track_base": 0.016,
+          "mmlu_kl_4way_vs_track_base": 0.10613067,
+          "mmlu_kl_vocab_vs_track_base": 7.69005775,
+          "precision_track": "bf16",
+          "regime": "bf16_persistent_master_faircast_sr",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.038848,
+          "wikitext2_ppl": 9.336263
+        },
+        "bf16_recursive_step_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.94667,
+              0.88,
+              0.94667,
+              0.57333
+            ],
+            [
+              0.94667,
+              0.86667,
+              0.95333,
+              0.74
+            ],
+            [
+              0.94667,
+              0.87333,
+              0.94667,
+              0.76
+            ],
+            [
+              0.94667,
+              0.86,
+              0.94667,
+              0.87333
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.18123,
+              0.28028,
+              0.16491,
+              1.11266
+            ],
+            [
+              0.16666,
+              0.27501,
+              0.14963,
+              1.00494
+            ],
+            [
+              0.1637,
+              0.27422,
+              0.17097,
+              1.20816
+            ],
+            [
+              0.15068,
+              0.27596,
+              0.15457,
+              0.37124
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 2.7235,
+          "cum_probe_u0_leak_sq": 0.044889,
+          "elapsed_sec": 302.19,
+          "final_avg_acc": 0.90667,
+          "final_avg_acc_delta_vs_track_base": 0.065,
+          "learning_acc_diag": 0.90834,
+          "mean_fold_alpha": 0.143088,
+          "mean_fold_zero_frac": 0.946172,
+          "mmlu_acc": 0.797,
+          "mmlu_delta_acc_vs_track_base": 0.007,
+          "mmlu_kl_4way_vs_track_base": 0.02842576,
+          "mmlu_kl_vocab_vs_track_base": 2.58643913,
+          "precision_track": "bf16",
+          "regime": "bf16_recursive_step_rtn",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.05155,
+          "wikitext2_ppl": 9.348965
+        },
+        "bf16_recursive_step_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.89333,
+              0.95333,
+              0.62667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.89333,
+              0.93333,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.88,
+              0.92667,
+              0.87333
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.37917,
+              0.28307,
+              0.15418,
+              1.10625
+            ],
+            [
+              0.23589,
+              0.29488,
+              0.15602,
+              1.05768
+            ],
+            [
+              0.21296,
+              0.28301,
+              0.14752,
+              1.44789
+            ],
+            [
+              0.16985,
+              0.2955,
+              0.16127,
+              0.31794
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 16.479,
+          "cum_probe_u0_leak_sq": 0.18713,
+          "elapsed_sec": 629.01,
+          "final_avg_acc": 0.90667,
+          "final_avg_acc_delta_vs_track_base": 0.065,
+          "learning_acc_diag": 0.90833,
+          "mean_fold_alpha": 1.000002,
+          "mean_fold_zero_frac": 0.906931,
+          "mmlu_acc": 0.804,
+          "mmlu_delta_acc_vs_track_base": 0.013,
+          "mmlu_kl_4way_vs_track_base": 0.1099795,
+          "mmlu_kl_vocab_vs_track_base": 7.73109674,
+          "precision_track": "bf16",
+          "regime": "bf16_recursive_step_sr",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.043398,
+          "wikitext2_ppl": 9.339992
+        },
+        "bf16_task_boundary_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.60667
+            ],
+            [
+              0.94,
+              0.88,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.93333,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.93333,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": 0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.3573,
+              0.282,
+              0.15698,
+              1.14601
+            ],
+            [
+              0.22454,
+              0.29048,
+              0.1546,
+              1.10052
+            ],
+            [
+              0.21945,
+              0.27864,
+              0.15684,
+              1.58378
+            ],
+            [
+              0.17631,
+              0.28402,
+              0.14916,
+              0.30779
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.6926,
+          "cum_probe_u0_leak_sq": 0.018396,
+          "elapsed_sec": 223.58,
+          "final_avg_acc": 0.91167,
+          "final_avg_acc_delta_vs_track_base": 0.07,
+          "learning_acc_diag": 0.91,
+          "mean_fold_alpha": 0.973927,
+          "mean_fold_zero_frac": 0.364909,
+          "mmlu_acc": 0.803,
+          "mmlu_delta_acc_vs_track_base": 0.012,
+          "mmlu_kl_4way_vs_track_base": 0.12757887,
+          "mmlu_kl_vocab_vs_track_base": 8.55642414,
+          "precision_track": "bf16",
+          "regime": "bf16_task_boundary_rtn",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.072832,
+          "wikitext2_ppl": 9.369426
+        },
+        "bf16_task_boundary_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88667,
+              0.96,
+              0.60667
+            ],
+            [
+              0.94,
+              0.88,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.94,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.89333,
+              0.92667,
+              0.88
+            ]
+          ],
+          "backward_transfer_bwt": 0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.35873,
+              0.28131,
+              0.15764,
+              1.13502
+            ],
+            [
+              0.2312,
+              0.29374,
+              0.15535,
+              1.09893
+            ],
+            [
+              0.2118,
+              0.28216,
+              0.14977,
+              1.45688
+            ],
+            [
+              0.16951,
+              0.28915,
+              0.16299,
+              0.3108
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 10.118,
+          "cum_probe_u0_leak_sq": 0.041421,
+          "elapsed_sec": 227.94,
+          "final_avg_acc": 0.91167,
+          "final_avg_acc_delta_vs_track_base": 0.07,
+          "learning_acc_diag": 0.91,
+          "mean_fold_alpha": 0.999995,
+          "mean_fold_zero_frac": 0.333873,
+          "mmlu_acc": 0.804,
+          "mmlu_delta_acc_vs_track_base": 0.013,
+          "mmlu_kl_4way_vs_track_base": 0.11957029,
+          "mmlu_kl_vocab_vs_track_base": 8.30968189,
+          "precision_track": "bf16",
+          "regime": "bf16_task_boundary_sr",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.056125,
+          "wikitext2_ppl": 9.352719
+        },
+        "bf16_unfolded_fp32_fixed_r16_kfac": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88,
+              0.94667,
+              0.60667
+            ],
+            [
+              0.94,
+              0.88,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.89333,
+              0.93333,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.88,
+              0.93333,
+              0.88
+            ]
+          ],
+          "backward_transfer_bwt": 0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.35688,
+              0.28317,
+              0.15971,
+              1.13835
+            ],
+            [
+              0.21908,
+              0.2902,
+              0.15493,
+              1.05787
+            ],
+            [
+              0.19463,
+              0.27774,
+              0.14264,
+              1.43882
+            ],
+            [
+              0.15378,
+              0.28323,
+              0.15103,
+              0.31961
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.2234,
+          "cum_probe_u0_leak_sq": 2.6909e-15,
+          "elapsed_sec": 341.85,
+          "final_avg_acc": 0.91,
+          "final_avg_acc_delta_vs_track_base": 0.06833,
+          "learning_acc_diag": 0.90833,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.803,
+          "mmlu_delta_acc_vs_track_base": 0.013,
+          "mmlu_kl_4way_vs_track_base": 0.09279026,
+          "mmlu_kl_vocab_vs_track_base": 7.86479044,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_fixed_r16_kfac",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.040019,
+          "wikitext2_ppl": 9.337434
+        },
+        "bf16_unfolded_fp32_fixed_r16_svd": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88,
+              0.94667,
+              0.60667
+            ],
+            [
+              0.94,
+              0.86667,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.89333,
+              0.92667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.93333,
+              0.89333
+            ]
+          ],
+          "backward_transfer_bwt": 0.00889,
+          "choice_nll_matrix_4x4": [
+            [
+              0.35688,
+              0.28317,
+              0.15971,
+              1.13835
+            ],
+            [
+              0.21989,
+              0.28913,
+              0.15729,
+              1.05654
+            ],
+            [
+              0.19312,
+              0.27669,
+              0.16503,
+              1.47096
+            ],
+            [
+              0.16272,
+              0.28118,
+              0.15125,
+              0.31533
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.17,
+          "cum_probe_u0_leak_sq": 2.6308e-15,
+          "elapsed_sec": 342.2,
+          "final_avg_acc": 0.91333,
+          "final_avg_acc_delta_vs_track_base": 0.07167,
+          "learning_acc_diag": 0.90667,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.801,
+          "mmlu_delta_acc_vs_track_base": 0.011,
+          "mmlu_kl_4way_vs_track_base": 0.10941321,
+          "mmlu_kl_vocab_vs_track_base": 8.10924053,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_fixed_r16_svd",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.045639,
+          "wikitext2_ppl": 9.343054
+        },
+        "bf16_unfolded_fp32_full": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.59333
+            ],
+            [
+              0.94,
+              0.88667,
+              0.94667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.92667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.87333,
+              0.92667,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": -0.00445,
+          "choice_nll_matrix_4x4": [
+            [
+              0.35225,
+              0.27865,
+              0.15679,
+              1.14087
+            ],
+            [
+              0.22696,
+              0.29014,
+              0.15946,
+              1.0613
+            ],
+            [
+              0.22061,
+              0.27903,
+              0.15154,
+              1.47381
+            ],
+            [
+              0.17261,
+              0.29407,
+              0.15989,
+              0.31418
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 8.0419,
+          "cum_probe_u0_leak_sq": 2.4517e-14,
+          "elapsed_sec": 343.19,
+          "final_avg_acc": 0.90667,
+          "final_avg_acc_delta_vs_track_base": 0.065,
+          "learning_acc_diag": 0.91,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.804,
+          "mmlu_delta_acc_vs_track_base": 0.014,
+          "mmlu_kl_4way_vs_track_base": 0.11194156,
+          "mmlu_kl_vocab_vs_track_base": 8.07906055,
+          "precision_track": "bf16",
+          "regime": "bf16_unfolded_fp32_full",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.018592,
+          "wikitext2_ppl": 9.316007
+        },
+        "fp8_persistent_master_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.89333,
+              0.95333,
+              0.64667
+            ],
+            [
+              0.93333,
+              0.88667,
+              0.96,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.87333,
+              0.94,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.93333,
+              0.87333
+            ]
+          ],
+          "backward_transfer_bwt": -0.00222,
+          "choice_nll_matrix_4x4": [
+            [
+              0.4219,
+              0.28799,
+              0.15064,
+              1.11489
+            ],
+            [
+              0.31489,
+              0.30526,
+              0.14678,
+              1.05115
+            ],
+            [
+              0.266,
+              0.28387,
+              0.18682,
+              1.63465
+            ],
+            [
+              0.21848,
+              0.2943,
+              0.16668,
+              0.3328
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 46.115,
+          "cum_probe_u0_leak_sq": 0.83076,
+          "elapsed_sec": 948.39,
+          "final_avg_acc": 0.90833,
+          "final_avg_acc_delta_vs_track_base": 0.06666,
+          "learning_acc_diag": 0.91,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.796,
+          "mmlu_delta_acc_vs_track_base": 0.01,
+          "mmlu_kl_4way_vs_track_base": 0.16681837,
+          "mmlu_kl_vocab_vs_track_base": 7.60065413,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_persistent_master_sr",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": -0.038411,
+          "wikitext2_ppl": 9.422645
+        },
+        "fp8_recursive_step_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88667,
+              0.95333,
+              0.58667
+            ],
+            [
+              0.94667,
+              0.88667,
+              0.94667,
+              0.63333
+            ],
+            [
+              0.94,
+              0.89333,
+              0.95333,
+              0.68
+            ],
+            [
+              0.94667,
+              0.89333,
+              0.95333,
+              0.76
+            ]
+          ],
+          "backward_transfer_bwt": 0.00444,
+          "choice_nll_matrix_4x4": [
+            [
+              0.13153,
+              0.27633,
+              0.16377,
+              1.05651
+            ],
+            [
+              0.12995,
+              0.27898,
+              0.16091,
+              1.02033
+            ],
+            [
+              0.13238,
+              0.27751,
+              0.15006,
+              0.98187
+            ],
+            [
+              0.13295,
+              0.27592,
+              0.14826,
+              0.86741
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 0.91641,
+          "cum_probe_u0_leak_sq": 0.021237,
+          "elapsed_sec": 281.8,
+          "final_avg_acc": 0.88833,
+          "final_avg_acc_delta_vs_track_base": 0.04666,
+          "learning_acc_diag": 0.885,
+          "mean_fold_alpha": 0.011151,
+          "mean_fold_zero_frac": 0.995644,
+          "mmlu_acc": 0.786,
+          "mmlu_delta_acc_vs_track_base": 0.0,
+          "mmlu_kl_4way_vs_track_base": 0.00086505,
+          "mmlu_kl_vocab_vs_track_base": 0.02131202,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_recursive_step_rtn",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.015396,
+          "wikitext2_ppl": 9.476452
+        },
+        "fp8_recursive_step_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.95333,
+              0.88,
+              0.95333,
+              0.62
+            ],
+            [
+              0.94667,
+              0.89333,
+              0.96667,
+              0.76
+            ],
+            [
+              0.94,
+              0.89333,
+              0.95333,
+              0.76
+            ],
+            [
+              0.95333,
+              0.89333,
+              0.93333,
+              0.88667
+            ]
+          ],
+          "backward_transfer_bwt": -0.00667,
+          "choice_nll_matrix_4x4": [
+            [
+              0.36638,
+              0.28812,
+              0.15173,
+              1.15467
+            ],
+            [
+              0.2382,
+              0.30658,
+              0.14281,
+              1.10824
+            ],
+            [
+              0.22705,
+              0.29731,
+              0.16365,
+              1.5432
+            ],
+            [
+              0.18514,
+              0.3089,
+              0.14085,
+              0.32139
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 150.16,
+          "cum_probe_u0_leak_sq": 3.0984,
+          "elapsed_sec": 454.63,
+          "final_avg_acc": 0.91666,
+          "final_avg_acc_delta_vs_track_base": 0.075,
+          "learning_acc_diag": 0.92167,
+          "mean_fold_alpha": 1.000012,
+          "mean_fold_zero_frac": 0.990166,
+          "mmlu_acc": 0.79,
+          "mmlu_delta_acc_vs_track_base": 0.004,
+          "mmlu_kl_4way_vs_track_base": 0.13774937,
+          "mmlu_kl_vocab_vs_track_base": 7.81302452,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_recursive_step_sr",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.232553,
+          "wikitext2_ppl": 9.693609
+        },
+        "fp8_task_boundary_rtn": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.88667,
+              0.95333,
+              0.59333
+            ],
+            [
+              0.93333,
+              0.88,
+              0.95333,
+              0.72667
+            ],
+            [
+              0.94,
+              0.88,
+              0.96,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88,
+              0.95333,
+              0.77333
+            ]
+          ],
+          "backward_transfer_bwt": 0.0,
+          "choice_nll_matrix_4x4": [
+            [
+              0.12801,
+              0.28037,
+              0.16185,
+              1.0884
+            ],
+            [
+              0.12417,
+              0.2728,
+              0.14965,
+              1.00373
+            ],
+            [
+              0.12587,
+              0.26999,
+              0.14447,
+              1.0527
+            ],
+            [
+              0.12158,
+              0.26631,
+              0.13777,
+              0.67155
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 2.5573,
+          "cum_probe_u0_leak_sq": 0.047829,
+          "elapsed_sec": 185.11,
+          "final_avg_acc": 0.88666,
+          "final_avg_acc_delta_vs_track_base": 0.045,
+          "learning_acc_diag": 0.88667,
+          "mean_fold_alpha": 0.201035,
+          "mean_fold_zero_frac": 0.924331,
+          "mmlu_acc": 0.79,
+          "mmlu_delta_acc_vs_track_base": 0.004,
+          "mmlu_kl_4way_vs_track_base": 0.01464785,
+          "mmlu_kl_vocab_vs_track_base": 0.80936801,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_task_boundary_rtn",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.035802,
+          "wikitext2_ppl": 9.496858
+        },
+        "fp8_task_boundary_sr": {
+          "acc_matrix_4x4": [
+            [
+              0.93333,
+              0.88667,
+              0.95333,
+              0.63333
+            ],
+            [
+              0.94,
+              0.88,
+              0.96667,
+              0.76667
+            ],
+            [
+              0.94,
+              0.90667,
+              0.92667,
+              0.76667
+            ],
+            [
+              0.94667,
+              0.92,
+              0.93333,
+              0.88
+            ]
+          ],
+          "backward_transfer_bwt": 0.02,
+          "choice_nll_matrix_4x4": [
+            [
+              0.39682,
+              0.28721,
+              0.14837,
+              1.14994
+            ],
+            [
+              0.2341,
+              0.30484,
+              0.14516,
+              1.12732
+            ],
+            [
+              0.20455,
+              0.28917,
+              0.18399,
+              1.63921
+            ],
+            [
+              0.17241,
+              0.30095,
+              0.16124,
+              0.33838
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 91.303,
+          "cum_probe_u0_leak_sq": 1.7957,
+          "elapsed_sec": 189.81,
+          "final_avg_acc": 0.92,
+          "final_avg_acc_delta_vs_track_base": 0.07833,
+          "learning_acc_diag": 0.905,
+          "mean_fold_alpha": 0.999668,
+          "mean_fold_zero_frac": 0.864804,
+          "mmlu_acc": 0.793,
+          "mmlu_delta_acc_vs_track_base": 0.007,
+          "mmlu_kl_4way_vs_track_base": 0.15190308,
+          "mmlu_kl_vocab_vs_track_base": 8.27152348,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_task_boundary_sr",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.076122,
+          "wikitext2_ppl": 9.537178
+        },
+        "fp8_unfolded_fp32_fixed_r16_kfac": {
+          "acc_matrix_4x4": [
+            [
+              0.94,
+              0.88667,
+              0.94667,
+              0.6
+            ],
+            [
+              0.94,
+              0.87333,
+              0.96,
+              0.76667
+            ],
+            [
+              0.94,
+              0.88667,
+              0.93333,
+              0.76667
+            ],
+            [
+              0.93333,
+              0.88667,
+              0.94667,
+              0.9
+            ]
+          ],
+          "backward_transfer_bwt": 0.00667,
+          "choice_nll_matrix_4x4": [
+            [
+              0.40077,
+              0.28683,
+              0.15341,
+              1.16756
+            ],
+            [
+              0.24981,
+              0.30504,
+              0.14647,
+              1.08682
+            ],
+            [
+              0.21934,
+              0.28896,
+              0.14579,
+              1.41911
+            ],
+            [
+              0.17766,
+              0.2889,
+              0.14947,
+              0.31773
+            ]
+          ],
+          "cum_probe_eff_fro_sq": 5.1892,
+          "cum_probe_u0_leak_sq": 2.6545e-15,
+          "elapsed_sec": 318.21,
+          "final_avg_acc": 0.91667,
+          "final_avg_acc_delta_vs_track_base": 0.075,
+          "learning_acc_diag": 0.91167,
+          "mean_fold_alpha": 1.0,
+          "mean_fold_zero_frac": 0.0,
+          "mmlu_acc": 0.798,
+          "mmlu_delta_acc_vs_track_base": 0.012,
+          "mmlu_kl_4way_vs_track_base": 0.11370471,
+          "mmlu_kl_vocab_vs_track_base": 7.61756992,
+          "precision_track": "fp8_e4m3",
+          "regime": "fp8_unfolded_fp32_fixed_r16_kfac",
+          "seed": 44,
+          "wikitext2_delta_ppl_vs_track_base": 0.017391,
+          "wikitext2_ppl": 9.478447
+        }
+      }
+    },
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "tasks": [
+      "arc_challenge",
+      "boolq",
+      "sst2",
+      "ag_news"
+    ]
+  },
+  "runtime": {
+    "cublas_workspace_config": ":4096:8",
+    "cuda_available": true,
+    "cuda_version": "12.6",
+    "cudnn_allow_tf32": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "device_name": "NVIDIA A100-SXM4-40GB",
+    "flash_sdp_enabled": false,
+    "fp8_kv_cache_banned": true,
+    "gpu_name": "NVIDIA A100-SXM4-40GB",
+    "gpu_vram_gb": 39.49,
+    "math_sdp_enabled": true,
+    "matmul_allow_tf32": false,
+    "mem_efficient_sdp_enabled": false,
+    "platform_info": "Linux-6.12.119+-x86_64-with-glibc2.39",
+    "q_chunk": 256,
+    "seed": 42,
+    "torch_version": "2.14.1+cu126",
+    "transformers_version": "5.27.1",
+    "use_deterministic_algorithms": true,
+    "warn_only": false
+  },
+  "wikitext2_meta": {
+    "blocks_sha256": "b08a2a0252f0ce6901ce1eed223961681b5a8831fde2161609a6cd3f577116d4",
+    "bos_prepended": false,
+    "bos_token_id": null,
+    "n_blocks": 290,
+    "n_tokens": 296960,
+    "seq_len": 1024,
+    "source": "Salesforce/wikitext:wikitext-2-raw-v1:test"
+  }
+}
