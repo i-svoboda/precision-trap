@@ -1,6 +1,6 @@
 # The Precision Trap in Continual Low-Precision Adaptation
 
-**Igor Svoboda** · Igor Sikorsky Kyiv Polytechnic Institute · Preprint (December 2026) · [Quickstart](#installation--quickstart) · [Main Results](#main-results) · [Reproduce](#reproducing-paper-tables--figures-cpu-20s) · [Lean 4](#lean-4-formalization) · [Experiments](#running-llm-experiments) · [Citation](#citation)
+**Igor Svoboda** · Igor Sikorsky Kyiv Polytechnic Institute · [arXiv:2612.48059](https://arxiv.org/abs/2612.48059) ([PDF](https://arxiv.org/pdf/2612.48059)) · [Quickstart](#installation--quickstart) · [Main Results](#main-results) · [Reproduce](#reproducing-paper-tables--figures-cpu-20s) · [Lean 4](#lean-4-formalization) · [Experiments](#running-llm-experiments) · [Citation](#citation)
 
 Orthogonal continual learning prevents interference when $\Delta W U_0 = 0$, yet AdamW LoRA steps on 7B–9B models are tens to hundreds of times smaller than one `bf16` or `FP8` grid step ($41\times$ in `bf16` and $651\times$ in `FP8` near typical weights). Folding these updates onto the base grid triggers a two-sided trap: round-to-nearest erases sub-half-ULP entries, while stochastic rounding jumps full grid steps and injects noise into the protected subspace $U_0$. Keeping updates in a parallel `fp32` bank ($r=16$) consolidated via QR-SVD escapes both failure modes and holds $U_0$ leakage near $10^{-15}$ at ${\sim}1.2\%$ extra `bf16` memory (`2.4%` in `FP8`).
 
@@ -132,11 +132,15 @@ Structured citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ```bibtex
 @misc{svoboda2026precisiontrap,
-  title  = {The Precision Trap in Continual Low-Precision Adaptation},
-  author = {Igor Svoboda},
-  year   = {2026},
-  month  = {dec},
-  note   = {Preprint. Code, Lean 4 proofs, and raw data at https://github.com/i-svoboda/precision-trap}
+  title         = {The Precision Trap in Continual Low-Precision Adaptation},
+  author        = {Igor Svoboda},
+  year          = {2026},
+  month         = {dec},
+  eprint        = {2612.48059},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2612.48059},
+  url           = {https://arxiv.org/abs/2612.48059}
 }
 ```
 

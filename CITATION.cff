@@ -31,5 +31,6 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0001-1709-2904"
   year: 2026
   month: 12
-  url: "https://github.com/i-svoboda/precision-trap"
-  notes: "Preprint"
+  doi: "10.48550/arXiv.2612.48059"
+  url: "https://arxiv.org/abs/2612.48059"
+  notes: "arXiv:2612.48059 [cs.LG]"

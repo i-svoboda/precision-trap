@@ -36,6 +36,7 @@ gpu = [
 ]
 
 [project.urls]
+Paper = "https://arxiv.org/abs/2612.48059"
 Repository = "https://github.com/i-svoboda/precision-trap"
 
 [tool.setuptools.packages.find]
